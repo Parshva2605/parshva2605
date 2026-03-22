@@ -1,5 +1,58 @@
-# 💫 About Me:
-# Hey, I'm Parshva Shah 👋<br><br>🎓 B.Tech IT Engineering · MBIT, Gujarat · CGPA 8.5  <br>⚡ 3rd year student building at the intersection of AI, systems and bold design<br><br>## What I Do<br><br>I build things that actually work — from AI-powered healthcare bots <br>to quantum protein predictors to Rust OCR engines. <br>13 hackathons in, 8 finals, 1 win, and still going.<br><br>## Currently<br><br>- 🔭 Building full-stack apps and AI/ML projects<br>- 📦 Published **2 PyPI packages** → `pip install neuro-deblur` · `pip install neuro-low-light`  <br>- 🌱 Exploring Quantum ML, Rust + AI, and Computer Vision<br>- 💼 Open to **internship opportunities** in Software Engineering / AI-ML<br>- 🌐 Portfolio → [parshva.tech](https://parshva.tech)<br><br>## Tech Stack<br><br>**Languages** → Python · JavaScript · TypeScript · Rust · SQL  <br>**Frameworks** → React · Next.js · Flask · Tailwind CSS  <br>**AI/ML** → PyTorch · NAFNet · Zero-DCE++ · Qiskit · VQE  <br>**Tools** → Git · Docker · Supabase · PostgreSQL · Vercel · Linux  <br><br>## Highlights<br><br>| | |<br>|---|---|<br>| 🏆 Hackathon Winner | MediMind — AI Rural Healthcare Platform |<br>| ⚛️ IBM Qiskit Finalist | Quantum Protein Structure Predictor |<br>| 🏢 Odoo Finalist | Production ERP with PhonePe Integration |<br>| 📡 IEEE Finalist | Hardware + AI Challenge |<br>| 📦 PyPI Author | neuro-deblur · neuro-low-light |<br>| 🥇 Business Comp | 1st Place — College Level |<br>| 🏫 5x College Finalist | CHARUSAT · GCET · ADIT · PARUL · Adani |<br><br>## Connect<br><br>[![Portfolio](https://img.shields.io/badge/Portfolio-parshva.tech-FF6B00?style=flat&logo=vercel)](https://parshva.tech)<br>[![LinkedIn](https://img.shields.io/badge/LinkedIn-parshva2605-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/parshva2605)<br>[![Kaggle](https://img.shields.io/badge/Kaggle-shahparshva2605-20BEFF?style=flat&logo=kaggle)](https://www.kaggle.com/shahparshva2605)<br>[![Email](https://img.shields.io/badge/Email-shahparshva2005@gmail.com-EA4335?style=flat&logo=gmail)](mailto:shahparshva2005@gmail.com)
+# Hey, I'm Parshva Shah 👋
+
+🎓 B.Tech IT Engineering · MBIT, Gujarat · CGPA 8.5
+&nbsp;·&nbsp; 3rd year · building at the intersection of **AI, systems, and bold design**
+
+---
+
+## About
+
+I build things that actually work — from AI-powered healthcare platforms to quantum protein predictors to Rust OCR engines. **13 hackathons in, 8 finals, 1 win, and still going.**
+
+Currently open to **internship opportunities** in Software Engineering / AI-ML.
+
+---
+
+## What I'm Working On
+
+- 🔭 Full-stack apps and AI/ML projects
+- 📦 Published **2 PyPI packages** — `pip install neuro-deblur` · `pip install neuro-low-light`
+- 🌱 Exploring Quantum ML, Rust + AI, and Computer Vision
+- 🌐 Portfolio → [parshva.tech](https://parshva.tech)
+
+---
+
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| **Languages** | Python · JavaScript · TypeScript · Rust · SQL |
+| **Frameworks** | React · Next.js · Flask · Tailwind CSS |
+| **AI / ML** | PyTorch · NAFNet · Zero-DCE++ · Qiskit · VQE |
+| **Tools** | Git · Docker · Supabase · PostgreSQL · Vercel · Linux |
+
+---
+
+## Highlights
+
+| | Project |
+|---|---|
+| 🏆 Hackathon Winner | MediMind — AI Rural Healthcare Platform |
+| ⚛️ IBM Qiskit Finalist | Quantum Protein Structure Predictor |
+| 🏢 Odoo Finalist | Production ERP with PhonePe Integration |
+| 📡 IEEE Finalist | Hardware + AI Challenge |
+| 📦 PyPI Author | `neuro-deblur` · `neuro-low-light` |
+| 🥇 Business Competition | 1st Place — College Level |
+| 🏫 5× College Finalist | CHARUSAT · GCET · ADIT · PARUL · Adani |
+
+---
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-parshva.tech-FF6B00?style=flat&logo=vercel)](https://parshva.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-parshva2605-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/parshva2605)
+[![Kaggle](https://img.shields.io/badge/Kaggle-shahparshva2605-20BEFF?style=flat&logo=kaggle)](https://www.kaggle.com/shahparshva2605)
+[![Email](https://img.shields.io/badge/Email-shahparshva2005@gmail.com-EA4335?style=flat&logo=gmail)](mailto:shahparshva2005@gmail.com)
 
 
 ## 🌐 Socials:
